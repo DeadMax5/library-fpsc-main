@@ -1,0 +1,49 @@
+:root {
+    --system-navy: #214b70;
+    --system-navy-dark: #163a59;
+    --system-teal: #1d5966;
+    --system-green: #286044;
+    --system-red: #963b36;
+    --system-amber: #84622b;
+    --system-border: #b8c5d0;
+}
+
+.btn:not(.btn-link) {
+    min-height: 38px;
+    padding: .55rem 1rem;
+    border-radius: .55rem;
+    border-width: 1px;
+    font-family: inherit;
+    font-size: .84rem;
+    font-weight: 700;
+    line-height: 1.35;
+    transition: color .18s ease, background-color .18s ease, border-color .18s ease, box-shadow .18s ease, transform .18s ease;
+}
+
+.btn:not(.btn-link):hover { transform: translateY(-1px); }
+.btn:not(.btn-link):focus-visible { box-shadow: 0 0 0 .2rem rgba(33, 75, 112, .18); }
+
+.btn-primary, .btn-gov-primary { color: #fff; background: var(--system-navy); border-color: var(--system-navy); }
+.btn-primary:hover, .btn-gov-primary:hover { color: #fff; background: var(--system-navy-dark); border-color: var(--system-navy-dark); }
+.btn-secondary { color: #fff; background: #536170; border-color: #536170; }
+.btn-secondary:hover { color: #fff; background: #3f4b57; border-color: #3f4b57; }
+.btn-success { color: #fff; background: var(--system-green); border-color: var(--system-green); }
+.btn-success:hover { color: #fff; background: #1d4e38; border-color: #1d4e38; }
+.btn-danger { color: #fff; background: var(--system-red); border-color: var(--system-red); }
+.btn-danger:hover { color: #fff; background: #78302c; border-color: #78302c; }
+.btn-warning { color: #fff; background: var(--system-amber); border-color: var(--system-amber); }
+.btn-warning:hover { color: #fff; background: #694d22; border-color: #694d22; }
+.btn-info { color: #fff; background: var(--system-teal); border-color: var(--system-teal); }
+.btn-info:hover { color: #fff; background: #164751; border-color: #164751; }
+.btn-outline-primary { color: var(--system-navy); border-color: var(--system-navy); background: #fff; }
+.btn-outline-primary:hover { color: #fff; background: var(--system-navy); border-color: var(--system-navy); }
+.btn-outline-secondary { color: #536170; border-color: var(--system-border); background: #fff; }
+.btn-outline-secondary:hover { color: #fff; background: #536170; border-color: #536170; }
+.btn-outline-danger { color: var(--system-red); border-color: #d5aaa6; background: #fff; }
+.btn-outline-danger:hover { color: #fff; background: var(--system-red); border-color: var(--system-red); }
+
+.book-upload-progress { display: none; }
+.book-upload-progress.is-visible { display: block; }
+.book-upload-progress .progress { height: 12px; }
+.book-upload-progress .progress-bar { transition: width .2s ease; }
+.book-upload-form.is-uploading button[type="submit"] { cursor: wait; }

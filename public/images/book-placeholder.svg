@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" width="300" height="400">
+  <!-- Background -->
+  <rect width="300" height="400" fill="#f1f5f9"/>
+  
+  <!-- Book spine -->
+  <rect x="10" y="10" width="280" height="380" fill="#e2e8f0" stroke="#cbd5e1" stroke-width="2"/>
+  
+  <!-- Book pages effect -->
+  <rect x="15" y="15" width="270" height="370" fill="#f8fafc" stroke="#d1d5db" stroke-width="1"/>
+  
+  <!-- Book icon -->
+  <g transform="translate(150, 180)">
+    <!-- Open book -->
+    <path d="M -40 -20 L -20 -30 L -20 50 L -40 40 Z" fill="#94a3b8" opacity="0.8"/>
+    <path d="M 40 -20 L 20 -30 L 20 50 L 40 40 Z" fill="#94a3b8" opacity="0.8"/>
+    
+    <!-- Book pages -->
+    <rect x="-20" y="-30" width="40" height="80" fill="#f0f4f8" stroke="#cbd5e1" stroke-width="1"/>
+    
+    <!-- Reading lines -->
+    <line x1="-15" y1="-15" x2="15" y2="-15" stroke="#cbd5e1" stroke-width="1"/>
+    <line x1="-15" y1="-5" x2="15" y2="-5" stroke="#cbd5e1" stroke-width="1"/>
+    <line x1="-15" y1="5" x2="15" y2="5" stroke="#cbd5e1" stroke-width="1"/>
+    <line x1="-15" y1="15" x2="15" y2="15" stroke="#cbd5e1" stroke-width="1"/>
+    <line x1="-15" y1="25" x2="15" y2="25" stroke="#cbd5e1" stroke-width="1"/>
+  </g>
+  
+  <!-- Text -->
+  <text x="150" y="340" font-size="16" font-weight="bold" fill="#64748b" text-anchor="middle" font-family="Arial">لا توجد صورة</text>
+</svg>

@@ -1,0 +1,22 @@
+#qrs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 20px;
+    }
+
+    .qr-box {
+      border: 1px solid #ccc;
+      padding: 10px;
+      text-align: center;
+      width: fit-content;
+    }
+
+    @media print {
+      button, h2 {
+        display: none;
+      }
+      body {
+        margin: 0;
+      }
+    }

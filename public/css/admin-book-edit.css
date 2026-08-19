@@ -1,0 +1,47 @@
+.admin-book-edit { max-width: 1500px; margin: 0 auto; padding: 12px 8px 48px; color: #23384d; }
+.edit-hero { padding: 26px 30px; border-radius: 18px; color: #fff; background: linear-gradient(120deg, #073b73, #0b6b87); box-shadow: 0 16px 32px rgba(7, 59, 115, .16); }
+.edit-hero h2 { font-size: 1.65rem; }
+.edit-breadcrumb { margin-bottom: 10px; color: rgba(255, 255, 255, .7); font-size: .78rem; }
+.edit-book-name { max-width: 780px; color: rgba(255, 255, 255, .82); font-size: 1rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.edit-back-btn { color: #075087; border: 0; font-weight: 700; box-shadow: 0 8px 18px rgba(0, 0, 0, .12); }
+.edit-back-btn:hover { color: #053b67; background: #f4f9fc; }
+.edit-shell { overflow: hidden; border: 1px solid #e1e9f2 !important; border-radius: 18px; background: #fff; box-shadow: 0 12px 28px rgba(20, 55, 90, .07); }
+.edit-shell-header { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 20px 26px; border-bottom: 1px solid #e8eef4; background: #fbfdff; }
+.edit-shell-header h5 { color: #24425e; }
+.edit-kicker { display: block; margin-bottom: 4px; color: #698096; font-size: .7rem; font-weight: 700; letter-spacing: .02em; }
+.edit-status { padding: 7px 12px; border: 1px solid #d9e6ef; border-radius: 999px; color: #24708a; background: #f1f8fb; font-size: .76rem; font-weight: 700; white-space: nowrap; }
+.edit-fields-column > .row > div { position: relative; }
+.admin-book-edit .form-label { margin-bottom: 7px; color: #3d556d; font-size: .84rem; }
+.admin-book-edit .form-control, .admin-book-edit .form-select, .admin-book-edit .select2-container--default .select2-selection--multiple { min-height: 44px; border-color: #d6e2ec; border-radius: 10px; color: #263f56; background-color: #fff; transition: border-color .2s ease, box-shadow .2s ease; }
+.admin-book-edit .form-control:focus, .admin-book-edit .form-select:focus, .admin-book-edit .select2-container--default.select2-container--focus .select2-selection--multiple { border-color: #3287a0; box-shadow: 0 0 0 3px rgba(50, 135, 160, .12); }
+.admin-book-edit textarea.form-control { min-height: 100px; resize: vertical; }
+.admin-book-edit .input-group-text { border-color: #d6e2ec; color: #5d7890; background: #f6f9fb !important; }
+.admin-book-edit .input-group .form-control { border-inline-start: 0; }
+.admin-book-edit .form-check.form-switch { border-color: #dce7ee !important; background: #f7fbfc !important; }
+.admin-book-edit .form-check-input { width: 2.5em; height: 1.35em; cursor: pointer; }
+.edit-media-card { position: sticky; top: 20px; height: fit-content !important; border: 1px solid #dce7ee !important; border-radius: 15px; background: #f5fafc !important; }
+.media-heading { display: flex; align-items: center; gap: 12px; }
+.media-icon { display: grid; width: 42px; height: 42px; place-items: center; border-radius: 12px; color: #fff; background: #0b7189; box-shadow: 0 8px 16px rgba(11, 113, 137, .2); }
+.edit-cover-preview { display: block; width: 150px; height: 205px; margin-inline: auto; border: 6px solid #fff; border-radius: 10px; object-fit: cover; box-shadow: 0 12px 22px rgba(22, 55, 82, .16) !important; }
+.edit-empty-cover { padding: 35px 20px; border: 1px dashed #b9ccd8; border-radius: 12px; background: #fff; }
+.edit-empty-cover i { color: #8aa3b3; }
+.edit-media-card .form-control { background: #fff; }
+.edit-media-card .alert { border: 0; border-radius: 10px; }
+.edit-divider { border-color: #d9e6ed; opacity: 1; }
+.edit-actions { border-top: 1px solid #e5edf2; }
+.edit-save-btn { min-width: 190px; border: 0; background: #d69220; box-shadow: 0 8px 16px rgba(214, 146, 32, .2); }
+.edit-save-btn:hover { background: #b87912; }
+.admin-book-edit .btn-light { border-color: #dce5ec; }
+.admin-book-edit .select2-container { width: 100% !important; }
+.admin-book-edit .select2-container--default .select2-selection--multiple { padding: 4px 8px; }
+
+@media (max-width: 767px) {
+    .admin-book-edit { padding-inline: 0; }
+    .edit-hero { padding: 22px 18px; border-radius: 14px; }
+    .edit-hero h2 { font-size: 1.35rem; }
+    .edit-shell-header { align-items: flex-start; flex-direction: column; padding: 18px; }
+    .edit-shell .card-body { padding: 18px !important; }
+    .edit-media-card { position: static; }
+    .edit-save-btn { width: 100%; margin-bottom: 10px; }
+    .edit-actions .btn-light { width: 100%; margin: 0 !important; }
+}
