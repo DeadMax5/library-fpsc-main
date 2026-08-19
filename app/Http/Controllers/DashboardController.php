@@ -11,7 +11,7 @@ class DashboardController extends Controller
 {
     public function index()
     {
-        // General Stats for Main Dashboard
+        // General Stats for Main Dashboard kjhbkjshdkjh
         $stats = [
             'total_books' => Book::where('publish_status', 'PUBLISHED')->count(),
             'categories' => Category::count(),
